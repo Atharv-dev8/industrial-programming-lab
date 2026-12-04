@@ -6,7 +6,7 @@ Programs are organized under a **Concept-First Architecture**, where implementat
 
 | Module | Status | C | C++ | Java | JavaScript | Total |
 |---|---|---:|---:|---:|---:|---:|
-| 01. Logic Building | In Progress | 148 | 0 | 45 | 27 | 220 |
+| 01. Logic Building | In Progress | 178 | 0 | 45 | 27 | 250 |
 | 02. Arrays & Matrices | In Progress | 5 | 0 | 0 | 4 | 9 |
 | 03. Strings | In Progress | 38 | 0 | 0 | 0 | 38 |
 | 04. Bit Manipulation | In Progress | 12 | 0 | 0 | 0 | 12 |
@@ -22,13 +22,13 @@ Programs are organized under a **Concept-First Architecture**, where implementat
 | 14. Multithreading | Not Started | 0 | 0 | 0 | 0 | 0 |
 | 15. Object-Oriented Design | Not Started | 0 | 0 | 0 | 0 | 0 |
 | 16. Design Patterns & LLD | Not Started | 0 | 0 | 0 | 0 | 0 |
-| **Total** | | **211** | **24** | **45** | **31** | **311** |
+| **Total** | | **241** | **24** | **45** | **31** | **341** |
 
 ---
 
-- **Total Completed Implementations:** 311 programs *(+ 1 shared C header file = 312 total source files)*
+- **Total Completed Implementations:** 341 programs *(+ 1 shared C header file = 342 total source files)*
 - **Language Breakdown:**
-  - **C:** 211 programs (+ 1 header)
+  - **C:** 241 programs (+ 1 header)
   - **C++:** 24 programs
   - **Java:** 45 programs
   - **JavaScript:** 31 programs
