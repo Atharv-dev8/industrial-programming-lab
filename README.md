@@ -75,11 +75,14 @@ industrial-programming-lab/
 │   ├── java/                             # Java implementations (45 programs)
 │   └── js/                               # JavaScript implementations (27 programs)
 ├── 02-arrays-and-matrices/               # Array operations, traversals, matrix manipulation
+│   ├── c/                                # C implementations (5 programs)
 │   └── js/                               # JavaScript implementations (4 programs)
 ├── 03-strings/                           # Character arrays, string algorithms, parsing, tokenization
 │   └── c/                                # C implementations (38 programs)
 ├── 04-bit-manipulation/                  # Bitwise operations, bit masks, binary arithmetic
+│   └── c/                                # C implementations (12 programs)
 ├── 05-memory-management/                 # Pointers, dynamic memory allocation, memory layouts
+│   └── c/                                # C implementations (7 programs)
 ├── 06-structures-and-generic-programming/# C structs, unions, function pointers, C++ templates
 │   ├── c/                                # C implementations (1 program)
 │   └── cpp/                              # C++ implementations (24 programs)
