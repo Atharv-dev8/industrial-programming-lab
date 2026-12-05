@@ -71,14 +71,14 @@ The repository enforces a **Concept-First Architecture**: implementations are cl
 ```text
 industrial-programming-lab/
 ├── 01-logic-building/                    # Decision making, iterative control, mathematical logic
-│   ├── c/                                # C implementations (178 programs + Header.h)
+│   ├── c/                                # C implementations (268 programs + Header.h)
 │   ├── java/                             # Java implementations (45 programs)
 │   └── js/                               # JavaScript implementations (27 programs)
 ├── 02-arrays-and-matrices/               # Array operations, traversals, matrix manipulation
 │   ├── c/                                # C implementations (5 programs)
 │   └── js/                               # JavaScript implementations (4 programs)
 ├── 03-strings/                           # Character arrays, string algorithms, parsing, tokenization
-│   └── c/                                # C implementations (38 programs)
+│   └── c/                                # C implementations (53 programs)
 ├── 04-bit-manipulation/                  # Bitwise operations, bit masks, binary arithmetic
 │   └── c/                                # C implementations (12 programs)
 ├── 05-memory-management/                 # Pointers, dynamic memory allocation, memory layouts
