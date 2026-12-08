@@ -75,25 +75,29 @@ industrial-programming-lab/
 │   ├── java/                             # Java implementations (45 programs)
 │   └── js/                               # JavaScript implementations (27 programs)
 ├── 02-arrays-and-matrices/               # Array operations, traversals, matrix manipulation
-│   ├── c/                                # C implementations (13 programs)
+│   ├── c/                                # C implementations (40 programs)
 │   ├── cpp/                              # C++ implementations (2 programs)
-│   ├── java/                             # Java implementations (10 programs)
+│   ├── java/                             # Java implementations (12 programs)
 │   └── js/                               # JavaScript implementations (4 programs)
 ├── 03-strings/                           # Character arrays, string algorithms, parsing, tokenization
-│   └── c/                                # C implementations (53 programs)
+│   └── c/                                # C implementations (61 programs)
 ├── 04-bit-manipulation/                  # Bitwise operations, bit masks, binary arithmetic
 │   └── c/                                # C implementations (12 programs)
 ├── 05-memory-management/                 # Pointers, dynamic memory allocation, memory layouts
-│   ├── c/                                # C implementations (17 programs)
-│   └── cpp/                              # C++ implementations (8 programs)
+│   ├── c/                                # C implementations (21 programs)
+│   └── cpp/                              # C++ implementations (13 programs)
 ├── 06-structures-and-generic-programming/# C structs, unions, function pointers, C++ templates
 │   ├── c/                                # C implementations (1 program)
 │   └── cpp/                              # C++ implementations (24 programs)
 ├── 07-recursion/                         # Recursive algorithms, call-stack mechanics, backtracking
+│   └── c/                                # C implementations (21 programs)
 ├── 08-data-structure-implementation/     # Linked lists, stacks, queues, trees, custom data structures
 ├── 09-searching-and-sorting/             # Linear/binary search, sorting algorithm implementations
+│   └── c/                                # C implementations (9 programs)
 ├── 10-core-java/                         # Core Java language features, console I/O, runtime architecture
+│   └── java/                             # Java implementations (4 programs)
 ├── 11-java-collections/                  # Lists, sets, maps, queues, iterators, comparators
+│   └── java/                             # Java implementations (42 programs)
 ├── 12-file-and-system-programming/       # File streams, binary I/O, serialization, system utilities
 ├── 13-network-programming/               # Socket programming, TCP/UDP client-server communication
 ├── 14-multithreading/                    # Threads, synchronization, locks, concurrency utilities
