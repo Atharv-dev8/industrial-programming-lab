@@ -92,6 +92,7 @@ industrial-programming-lab/
 ├── 07-recursion/                         # Recursive algorithms, call-stack mechanics, backtracking
 │   └── c/                                # C implementations (21 programs)
 ├── 08-data-structure-implementation/     # Linked lists, stacks, queues, trees, custom data structures
+│   └── c/                                # C implementations (30 programs)
 ├── 09-searching-and-sorting/             # Linear/binary search, sorting algorithm implementations
 │   └── c/                                # C implementations (9 programs)
 ├── 10-core-java/                         # Core Java language features, console I/O, runtime architecture
